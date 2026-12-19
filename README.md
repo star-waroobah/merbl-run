@@ -20,9 +20,10 @@ https://cad.onshape.com/documents/93837ea84d973657199ea468/w/c36ea60d45b6d37ee0b
 
 
 <img width="1122" height="755" alt="Screenshot 2026-12-17 002521" src="https://github.com/user-attachments/assets/a036de0f-97ae-4420-afc7-c4672f4fa3d7" />
-<img width="1030" height="756" alt="Screenshot 2026-12-17 002442" src="https://github.com/user-attachments/assets/6fdd0282-8851-4423-b4ab-9e32607f6e04" />
 <img width="831" height="767" alt="Screenshot 2026-12-17 002459" src="https://github.com/user-attachments/assets/61a311fc-9d65-4c64-b815-e9a1193b1a11" />
-<img width="1198" height="726" alt="Screenshot 2026-12-16 223637" src="https://github.com/user-attachments/assets/1ca362b1-5061-4bc2-9f52-486703c3fcb3" />
+<img width="970" height="761" alt="Screenshot 2026-12-20 005759" src="https://github.com/user-attachments/assets/8ff638de-adfb-4161-b5f3-6b6c651c3d84" />
+<img width="1025" height="617" alt="Screenshot 2026-12-20 000534" src="https://github.com/user-attachments/assets/85d6be18-acb7-41d7-a21b-009f19b27bcf" />
+<img width="1143" height="707" alt="Screenshot 2026-12-20 011621" src="https://github.com/user-attachments/assets/226192c9-1a4e-4166-8f9d-adb7d0e86d30" />
 
 
 
